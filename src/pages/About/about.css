@@ -1,0 +1,109 @@
+.about-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #020617, #1e3a8a);
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* ================= HERO ================= */
+.about-hero {
+    padding: 70px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #0f172a, #2563eb);
+}
+
+.about-hero h1 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+.about-hero p {
+    opacity: 0.85;
+    font-size: 1rem;
+}
+
+/* ================= CONTENT ================= */
+.about-content {
+    padding: 50px 20px;
+    max-width: 1000px;
+    margin: auto;
+    display: grid;
+    gap: 25px;
+}
+
+.about-card {
+    background: rgba(255, 255, 255, 0.08);
+    padding: 25px;
+    border-radius: 16px;
+    line-height: 1.6;
+}
+
+.about-card h2 {
+    margin-bottom: 10px;
+    color: #fb923c;
+}
+
+.about-card p {
+    opacity: 0.9;
+}
+
+/* ================= DEVELOPER HIGHLIGHT ================= */
+.about-card.highlight {
+    border: 2px solid #fb923c;
+    background: rgba(251, 146, 60, 0.08);
+}
+
+.dev-note {
+    margin-top: 10px;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+/* ================= BACK BUTTON ================= */
+.back-wrapper {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.back-btn {
+    padding: 12px 26px;
+    border-radius: 10px;
+    border: none;
+    background: #fb923c;
+    color: #020617;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.back-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(251, 146, 60, 0.4);
+}
+
+/* ================= TABLET ================= */
+@media (min-width: 640px) {
+    .about-hero h1 {
+        font-size: 2.6rem;
+    }
+
+    .about-card {
+        padding: 30px;
+    }
+}
+
+/* ================= DESKTOP ================= */
+@media (min-width: 1024px) {
+    .about-hero {
+        padding: 90px 20px;
+    }
+
+    .about-hero h1 {
+        font-size: 3rem;
+    }
+
+    .about-content {
+        gap: 35px;
+    }
+}

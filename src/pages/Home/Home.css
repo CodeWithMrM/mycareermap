@@ -1,0 +1,172 @@
+/* ================= PAGE WRAPPER ================= */
+.home-wrapper {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* ================= NAVBAR ================= */
+.home-navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px;
+    position: relative;
+}
+
+.home-logo-text {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+
+.home-burger {
+    background: none;
+    border: none;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.home-burger span {
+    width: 26px;
+    height: 3px;
+    background: white;
+    border-radius: 5px;
+}
+
+/* Mobile Menu */
+.home-nav-links {
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    background: rgba(0, 0, 0, 0.85);
+    padding: 15px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    opacity: 0;
+    pointer-events: none;
+    transition: 0.2s ease;
+}
+
+.home-nav-links.open {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.home-nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* ================= MAIN CONTENT ================= */
+.home-container {
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: auto;
+    text-align: center;
+}
+
+.home-logo {
+    width: 90px;
+    margin-bottom: 10px;
+}
+
+.home-title {
+    font-size: 2rem;
+    margin-bottom: 25px;
+}
+
+/* ================= SEARCH & FILTER ================= */
+.search-filter {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.search-filter input,
+.search-filter select {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+}
+
+/* ================= CAREER GRID ================= */
+.career-grid {
+    display: grid;
+    gap: 20px;
+}
+
+.career-card {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 14px;
+    text-decoration: none;
+    color: white;
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.career-card:hover {
+    transform: translateY(-3px);
+    background: rgba(255, 255, 255, 0.18);
+}
+
+.career-card h2 {
+    font-size: 1.1rem;
+    margin-bottom: 6px;
+}
+
+.career-field {
+    opacity: 0.7;
+    font-size: 0.9rem;
+}
+
+/* ================= TABLET ================= */
+@media (min-width: 640px) {
+    .home-burger {
+        display: none;
+    }
+
+    .home-nav-links {
+        position: static;
+        opacity: 1;
+        pointer-events: auto;
+        background: none;
+        flex-direction: row;
+        gap: 20px;
+        padding: 0;
+    }
+
+    .search-filter {
+        flex-direction: row;
+        max-width: 600px;
+        margin: 0 auto 40px;
+    }
+
+    .career-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ================= DESKTOP ================= */
+@media (min-width: 1024px) {
+    .home-title {
+        font-size: 2.6rem;
+    }
+
+    .career-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .home-logo {
+        width: 110px;
+    }
+}
